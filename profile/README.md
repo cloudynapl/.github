@@ -17,14 +17,6 @@
 
 Cloudyna tworzą pasjonaci dla pasjonatów. Spotykamy się, żeby szczerze rozmawiać o chmurze i AI: co działa, co nie działa i czego nauczyliśmy się po drodze. Organizujemy meetupy, zapraszamy prelegentów-praktyków i prowadzimy bazę wiedzy.
 
-## Co tu znajdziesz
-
-Tu trzymamy kod i materiały, na których działa społeczność.
-
-| Repozytorium | Co to |
-|---|---|
-| `mainpage` | Strona [cloudyna.net](https://www.cloudyna.net): wydarzenia, prelegenci, zespół, baza wiedzy, newsletter (po polsku i angielsku) |
-
 ## Dołącz
 
 - Przyjdź na najbliższy meetup: lista na [cloudyna.net](https://www.cloudyna.net).
@@ -41,4 +33,4 @@ Tu trzymamy kod i materiały, na których działa społeczność.
 
 Cloudyna is a community of Cloud & AI practitioners in Poland. We run meetups, host practitioner speakers and keep a knowledge base. Everything starts at **[cloudyna.net](https://www.cloudyna.net)** (the site is also available in English under `/en/`).
 
-This organization holds the code behind the community, starting with the website in `mainpage`. Want to speak or partner with us? Message us on [LinkedIn](https://www.linkedin.com/company/cloudyna/).
+Want to speak or partner with us? Message us on [LinkedIn](https://www.linkedin.com/company/cloudyna/).
